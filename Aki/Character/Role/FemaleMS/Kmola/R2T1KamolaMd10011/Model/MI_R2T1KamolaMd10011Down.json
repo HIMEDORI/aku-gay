@@ -1,0 +1,146 @@
+{
+  "BlendMode": 0,
+  "ShadingModel": 0,
+  "Textures": {
+    "MainTex": {
+      "ObjectName": "Texture2D'T_R2T1KamolaMd10011Down_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/FemaleMS/Kmola/R2T1KamolaMd10011/Model/T_R2T1KamolaMd10011Down_D.1"
+    },
+    "PM_Diffuse": {
+      "ObjectName": "Texture2D'T_R2T1KamolaMd10011Down_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/FemaleMS/Kmola/R2T1KamolaMd10011/Model/T_R2T1KamolaMd10011Down_D.1"
+    },
+    "T_R2T1KamolaMd10011Down_D": {
+      "ObjectName": "Texture2D'T_R2T1KamolaMd10011Down_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/FemaleMS/Kmola/R2T1KamolaMd10011/Model/T_R2T1KamolaMd10011Down_D.1"
+    },
+    "TypeMask": {
+      "ObjectName": "Texture2D'T_R2T1KamolaMd10011Down_ID'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/FemaleMS/Kmola/R2T1KamolaMd10011/Model/T_R2T1KamolaMd10011Down_ID.0"
+    },
+    "T_R2T1KamolaMd10011Down_ID": {
+      "ObjectName": "Texture2D'T_R2T1KamolaMd10011Down_ID'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/FemaleMS/Kmola/R2T1KamolaMd10011/Model/T_R2T1KamolaMd10011Down_ID.0"
+    },
+    "PM_Normals": {
+      "ObjectName": "Texture2D'T_R2T1KamolaMd10011Down_N'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/FemaleMS/Kmola/R2T1KamolaMd10011/Model/T_R2T1KamolaMd10011Down_N.1"
+    },
+    "Normal_Roughness_Metallic": {
+      "ObjectName": "Texture2D'T_R2T1KamolaMd10011Down_N'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/FemaleMS/Kmola/R2T1KamolaMd10011/Model/T_R2T1KamolaMd10011Down_N.1"
+    },
+    "Ramp": {
+      "ObjectName": "Texture2D'T_R2T1KamolaMd10011_Skin'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/FemaleMS/Kmola/R2T1KamolaMd10011/Model/T_R2T1KamolaMd10011_Skin.0"
+    },
+    "T_R2T1KamolaMd10011_Skin": {
+      "ObjectName": "Texture2D'T_R2T1KamolaMd10011_Skin'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/FemaleMS/Kmola/R2T1KamolaMd10011/Model/T_R2T1KamolaMd10011_Skin.0"
+    }
+  },
+  "Colors": {
+    "SkinSubsurfaceColor": {
+      "R": 0.752941,
+      "G": 0.662745,
+      "B": 0.607843,
+      "A": 1.0,
+      "Hex": "E1D5CD"
+    },
+    "SubsurfaceColor": {
+      "R": 0.505208,
+      "G": 0.505208,
+      "B": 0.505208,
+      "A": 0.0,
+      "Hex": "BDBDBD"
+    },
+    "EmissionColor": {
+      "R": 0.0,
+      "G": 1.0,
+      "B": 0.980515,
+      "A": 1.0,
+      "Hex": "00FFFD"
+    },
+    "SkinBaseColor": {
+      "R": 0.7,
+      "G": 0.685294,
+      "B": 0.65,
+      "A": 1.0,
+      "Hex": "DAD8D3"
+    },
+    "SkinBaseColorNight": {
+      "R": 0.905882,
+      "G": 0.886275,
+      "B": 0.811765,
+      "A": 0.0,
+      "Hex": "F5F2E9"
+    },
+    "SkinColor": {
+      "R": 0.958333,
+      "G": 0.938201,
+      "B": 0.889885,
+      "A": 1.0,
+      "Hex": "FBF8F3"
+    }
+  },
+  "Scalars": {
+    "UseSkinMask_DYN": 1.0,
+    "AniSwitch_ShadowColorBright": 1.0,
+    "SolidShadowView": 0.8,
+    "ShadowProcess": 0.5,
+    "ShadowWidth": 0.1,
+    "SolidShadowStrength": 0.0,
+    "NormalStrength": 1.0,
+    "DualSpecBackIntensity": 3.0,
+    "Spec_Int": 3.0,
+    "EdgeEnvBRDFIntensity": 0.0,
+    "MetalSpecularPower": 15.0,
+    "SpecularPower": 5.0,
+    "Roughness": 0.52381,
+    "Metalllic": 1.0,
+    "UseUVGradient_DYN": 1.0,
+    "UvGradientProcess": 0.56,
+    "BaseSphereLightInt": 0.3,
+    "ShowSphereLightMask": 0.0,
+    "RampInt": 0.5,
+    "RampPosition": 0.5,
+    "Param": 2.0,
+    "UVGradientSkinInt": 0.95,
+    "UVSaturationIntensity": 0.5,
+    "RefractionDepthBias": 0.0
+  },
+  "Switches": {
+    "UseTypeMask": true,
+    "UseSkinMask": true,
+    "UseToonMask": true,
+    "UseMainTexA": true,
+    "UseNormalMap": true,
+    "Use_SkinPBR_Wet": true,
+    "UsePBR": true,
+    "使用PBRMask": true,
+    "UseUVGradient": true,
+    "UseRampMask": true,
+    "UseRampColor": true,
+    "UseSkinAllRampColor": true
+  },
+  "Properties": {
+    "bHasStaticPermutationResource": true,
+    "BasePropertyOverrides": {
+      "bOverride_TwoSided": true,
+      "bEnableAdaptiveTessellation": true,
+      "ShadingModel": "MSM_ToonCommon",
+      "OpacityMaskClipValue": 0.3333,
+      "RenderQueue": 180,
+      "bCastRayTracedShadows": true,
+      "bIsOnlyForSkeletalMesh": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMorphTargets": true
+    }
+  },
+  "HasTopDiffuse": true,
+  "HasTopNormals": false,
+  "HasTopSpecularMasks": false,
+  "HasTopEmissive": false,
+  "IsTranslucent": false,
+  "IsNull": false
+}

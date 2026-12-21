@@ -1,0 +1,91 @@
+{
+  "BlendMode": 0,
+  "ShadingModel": 0,
+  "Textures": {
+    "MainTex": {
+      "ObjectName": "Texture2D'T_EKamolaMaskMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaMaskMd10011/Model/T_EKamolaMaskMd10011_D.1"
+    },
+    "PM_Diffuse": {
+      "ObjectName": "Texture2D'T_EKamolaMaskMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaMaskMd10011/Model/T_EKamolaMaskMd10011_D.1"
+    },
+    "T_EKamolaMaskMd10011_D": {
+      "ObjectName": "Texture2D'T_EKamolaMaskMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaMaskMd10011/Model/T_EKamolaMaskMd10011_D.1"
+    },
+    "PM_Normals": {
+      "ObjectName": "Texture2D'T_EKamolaMaskMd10011_N'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaMaskMd10011/Model/T_EKamolaMaskMd10011_N.1"
+    },
+    "Normal_Roughness_Metallic": {
+      "ObjectName": "Texture2D'T_EKamolaMaskMd10011_N'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaMaskMd10011/Model/T_EKamolaMaskMd10011_N.1"
+    },
+    "PBRCubeMap": {
+      "ObjectName": "TextureCube'T_Env_01_CUBE'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/CommonTexture/CharacterCubeMaps/T_Env_01_CUBE.0"
+    },
+    "T_Env_01_CUBE": {
+      "ObjectName": "TextureCube'T_Env_01_CUBE'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/CommonTexture/CharacterCubeMaps/T_Env_01_CUBE.0"
+    }
+  },
+  "Colors": {
+    "SubsurfaceColor": {
+      "R": 0.2,
+      "G": 0.2,
+      "B": 0.2,
+      "A": 0.0,
+      "Hex": "7C7C7C"
+    },
+    "EmissionColor": {
+      "R": 0.494792,
+      "G": 0.625,
+      "B": 0.60926,
+      "A": 0.0,
+      "Hex": "BBCFCD"
+    }
+  },
+  "Scalars": {
+    "SolidShadowView": 0.4,
+    "ShadowProcess": 0.6,
+    "ShadowWidth": 0.08,
+    "MaskShadowOffsetStrength": 0.04,
+    "SolidShadowStrength": 0.0,
+    "BreatheStrength": 1.0,
+    "BreatheFrequency": 0.5,
+    "MetalEmissionStrength": 2.0,
+    "MetalSpecularPower": 3.0,
+    "SpecularPower": 20.0,
+    "RefractionDepthBias": 0.0
+  },
+  "Switches": {
+    "UseMainTexA": true,
+    "UseAlphaBlendMode": false,
+    "UseBreathLight": true,
+    "UsePBR": true,
+    "使用PBRMask": true,
+    "UseNormalMap": true
+  },
+  "Properties": {
+    "bHasStaticPermutationResource": true,
+    "BasePropertyOverrides": {
+      "bOverride_TwoSided": true,
+      "bEnableAdaptiveTessellation": true,
+      "ShadingModel": "MSM_ToonCommon",
+      "OpacityMaskClipValue": 0.3333,
+      "RenderQueue": 180,
+      "bCastRayTracedShadows": true,
+      "bIsOnlyForSkeletalMesh": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMorphTargets": true
+    }
+  },
+  "HasTopDiffuse": true,
+  "HasTopNormals": false,
+  "HasTopSpecularMasks": false,
+  "HasTopEmissive": false,
+  "IsTranslucent": false,
+  "IsNull": false
+}

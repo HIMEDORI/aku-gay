@@ -1,0 +1,67 @@
+{
+  "BlendMode": 0,
+  "ShadingModel": 0,
+  "Textures": {
+    "MainTex": {
+      "ObjectName": "Texture2D'T_EKamolaDanbaoshiMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaDanbaoshiMd10011/Model/T_EKamolaDanbaoshiMd10011_D.1"
+    },
+    "PM_Diffuse": {
+      "ObjectName": "Texture2D'T_EKamolaDanbaoshiMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaDanbaoshiMd10011/Model/T_EKamolaDanbaoshiMd10011_D.1"
+    },
+    "T_EKamolaDanbaoshiMd10011_D": {
+      "ObjectName": "Texture2D'T_EKamolaDanbaoshiMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaDanbaoshiMd10011/Model/T_EKamolaDanbaoshiMd10011_D.1"
+    }
+  },
+  "Colors": {
+    "OutlineColor": {
+      "R": 0.151042,
+      "G": 0.151042,
+      "B": 0.151042,
+      "A": 1.0,
+      "Hex": "6C6C6C"
+    },
+    "OutlineColorTint": {
+      "R": 0.484375,
+      "G": 0.484375,
+      "B": 0.484375,
+      "A": 0.0,
+      "Hex": "B9B9B9"
+    }
+  },
+  "Scalars": {
+    "InnerOutlineMulti": 500.0,
+    "InnerOutlineOffset": 0.5,
+    "RefractionDepthBias": 0.0
+  },
+  "Switches": {
+    "UseMainTex": true,
+    "UseVertexColorB_InnerOutline": true,
+    "UseVertexGreen_OutlineWidth": true
+  },
+  "Properties": {
+    "bHasStaticPermutationResource": true,
+    "BasePropertyOverrides": {
+      "bOverride_TwoSided": true,
+      "bEnableAdaptiveTessellation": true,
+      "ShadingModel": "MSM_ToonOutline",
+      "OpacityMaskClipValue": 0.3333,
+      "RenderQueue": 250,
+      "bCastRayTracedShadows": true,
+      "bIsOnlyForSkeletalMesh": true,
+      "bDisableCastDynamicShadows": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMorphTargets": true,
+      "bIsBackFace": true,
+      "bUseFullPrecision": true
+    }
+  },
+  "HasTopDiffuse": true,
+  "HasTopNormals": false,
+  "HasTopSpecularMasks": false,
+  "HasTopEmissive": false,
+  "IsTranslucent": false,
+  "IsNull": false
+}

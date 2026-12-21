@@ -1,0 +1,59 @@
+{
+  "BlendMode": 0,
+  "ShadingModel": 0,
+  "Textures": {
+    "MainTex": {
+      "ObjectName": "Texture2D'T_Cups_Coffee_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Foods/Cups/Cups_Coffee/Model/T_Cups_Coffee_D.1"
+    },
+    "PM_Diffuse": {
+      "ObjectName": "Texture2D'T_Cups_Coffee_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Foods/Cups/Cups_Coffee/Model/T_Cups_Coffee_D.1"
+    },
+    "T_Cups_Coffee_D": {
+      "ObjectName": "Texture2D'T_Cups_Coffee_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Foods/Cups/Cups_Coffee/Model/T_Cups_Coffee_D.1"
+    },
+    "PBRCubeMap": {
+      "ObjectName": "TextureCube'T_Env_01_CUBE'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/CommonTexture/CharacterCubeMaps/T_Env_01_CUBE.0"
+    },
+    "T_Env_01_CUBE": {
+      "ObjectName": "TextureCube'T_Env_01_CUBE'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/CommonTexture/CharacterCubeMaps/T_Env_01_CUBE.0"
+    }
+  },
+  "Colors": {
+    "SubsurfaceColor": {
+      "R": 0.4,
+      "G": 0.4,
+      "B": 0.4,
+      "A": 0.0,
+      "Hex": "AAAAAA"
+    }
+  },
+  "Scalars": {
+    "SolidShadowStrength": 0.0,
+    "RefractionDepthBias": 0.0
+  },
+  "Switches": {},
+  "Properties": {
+    "BasePropertyOverrides": {
+      "bOverride_TwoSided": true,
+      "bEnableAdaptiveTessellation": true,
+      "ShadingModel": "MSM_ToonCommon",
+      "OpacityMaskClipValue": 0.3333,
+      "RenderQueue": 180,
+      "bCastRayTracedShadows": true,
+      "bIsOnlyForSkeletalMesh": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMorphTargets": true
+    }
+  },
+  "HasTopDiffuse": true,
+  "HasTopNormals": false,
+  "HasTopSpecularMasks": false,
+  "HasTopEmissive": false,
+  "IsTranslucent": false,
+  "IsNull": false
+}

@@ -1,0 +1,64 @@
+{
+  "BlendMode": 0,
+  "ShadingModel": 0,
+  "Textures": {
+    "MainTex": {
+      "ObjectName": "Texture2D'T_EKamolaBaoshiMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaBaoshiMd10011/Model/T_EKamolaBaoshiMd10011_D.1"
+    },
+    "PM_Diffuse": {
+      "ObjectName": "Texture2D'T_EKamolaBaoshiMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaBaoshiMd10011/Model/T_EKamolaBaoshiMd10011_D.1"
+    },
+    "T_EKamolaBaoshiMd10011_D": {
+      "ObjectName": "Texture2D'T_EKamolaBaoshiMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaBaoshiMd10011/Model/T_EKamolaBaoshiMd10011_D.1"
+    }
+  },
+  "Colors": {
+    "OutlineColor": {
+      "R": 0.15625,
+      "G": 0.15625,
+      "B": 0.15625,
+      "A": 1.0,
+      "Hex": "6E6E6E"
+    },
+    "OutlineColorTint": {
+      "R": 0.401042,
+      "G": 0.401042,
+      "B": 0.401042,
+      "A": 0.0,
+      "Hex": "AAAAAA"
+    }
+  },
+  "Scalars": {
+    "OutlineWidth": 0.17,
+    "RefractionDepthBias": 0.0
+  },
+  "Switches": {
+    "UseMainTex": true
+  },
+  "Properties": {
+    "bHasStaticPermutationResource": true,
+    "BasePropertyOverrides": {
+      "bOverride_TwoSided": true,
+      "bEnableAdaptiveTessellation": true,
+      "ShadingModel": "MSM_ToonOutline",
+      "OpacityMaskClipValue": 0.3333,
+      "RenderQueue": 250,
+      "bCastRayTracedShadows": true,
+      "bIsOnlyForSkeletalMesh": true,
+      "bDisableCastDynamicShadows": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMorphTargets": true,
+      "bIsBackFace": true,
+      "bUseFullPrecision": true
+    }
+  },
+  "HasTopDiffuse": true,
+  "HasTopNormals": false,
+  "HasTopSpecularMasks": false,
+  "HasTopEmissive": false,
+  "IsTranslucent": false,
+  "IsNull": false
+}

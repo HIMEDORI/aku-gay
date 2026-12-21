@@ -1,0 +1,100 @@
+{
+  "BlendMode": 0,
+  "ShadingModel": 0,
+  "Textures": {
+    "MainTex": {
+      "ObjectName": "Texture2D'T_EKamolaGunxiaoMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaGunxiaoMd10011/Model/T_EKamolaGunxiaoMd10011_D.1"
+    },
+    "PM_Diffuse": {
+      "ObjectName": "Texture2D'T_EKamolaGunxiaoMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaGunxiaoMd10011/Model/T_EKamolaGunxiaoMd10011_D.1"
+    },
+    "T_EKamolaGunxiaoMd10011_D": {
+      "ObjectName": "Texture2D'T_EKamolaGunxiaoMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaGunxiaoMd10011/Model/T_EKamolaGunxiaoMd10011_D.1"
+    },
+    "PM_Normals": {
+      "ObjectName": "Texture2D'T_EKamolaGunxiaoMd10011_N'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaGunxiaoMd10011/Model/T_EKamolaGunxiaoMd10011_N.1"
+    },
+    "Normal_Roughness_Metallic": {
+      "ObjectName": "Texture2D'T_EKamolaGunxiaoMd10011_N'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaGunxiaoMd10011/Model/T_EKamolaGunxiaoMd10011_N.1"
+    },
+    "PBRCubeMap": {
+      "ObjectName": "TextureCube'T_Env_01_CUBE'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/CommonTexture/CharacterCubeMaps/T_Env_01_CUBE.0"
+    },
+    "T_Env_01_CUBE": {
+      "ObjectName": "TextureCube'T_Env_01_CUBE'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/CommonTexture/CharacterCubeMaps/T_Env_01_CUBE.0"
+    },
+    "Ramp": {
+      "ObjectName": "Texture2D'T_HYtuanzi_kelaita_Gun_Skin'",
+      "ObjectPath": "Client/Content/Aki/Character/NPC/NPCProp/HYtuanzi_kelaita_Gun/Model/T_HYtuanzi_kelaita_Gun_Skin.0"
+    },
+    "T_HYtuanzi_kelaita_Gun_Skin": {
+      "ObjectName": "Texture2D'T_HYtuanzi_kelaita_Gun_Skin'",
+      "ObjectPath": "Client/Content/Aki/Character/NPC/NPCProp/HYtuanzi_kelaita_Gun/Model/T_HYtuanzi_kelaita_Gun_Skin.0"
+    }
+  },
+  "Colors": {
+    "SubsurfaceColor": {
+      "R": 0.401042,
+      "G": 0.401042,
+      "B": 0.401042,
+      "A": 0.0,
+      "Hex": "AAAAAA"
+    },
+    "EmissionColor": {
+      "R": 0.052665,
+      "G": 0.049987,
+      "B": 0.114583,
+      "A": 0.0,
+      "Hex": "413F5F"
+    }
+  },
+  "Scalars": {
+    "SolidShadowStrength": 0.0,
+    "BreatheStrength": 10.0,
+    "NormalStrength": 1.0,
+    "MatCapInt": 1.5,
+    "EdgeEnvBRDFIntensity": 0.0,
+    "MetalEmissionStrength": 1.5,
+    "MetalSpecularPower": 10.0,
+    "SpecularPower": 10.0,
+    "Roughness": 0.0,
+    "Metalllic": 1.0,
+    "RampInt": 1.0,
+    "RampPosition": 0.3,
+    "SolidShadow_RampPosition": 4.0,
+    "RefractionDepthBias": 0.0
+  },
+  "Switches": {
+    "UsePBR": true,
+    "使用PBRMask": true,
+    "UseNormalMap": true,
+    "UseRampColor": true
+  },
+  "Properties": {
+    "bHasStaticPermutationResource": true,
+    "BasePropertyOverrides": {
+      "bOverride_TwoSided": true,
+      "bEnableAdaptiveTessellation": true,
+      "ShadingModel": "MSM_ToonCommon",
+      "OpacityMaskClipValue": 0.3333,
+      "RenderQueue": 180,
+      "bCastRayTracedShadows": true,
+      "bIsOnlyForSkeletalMesh": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMorphTargets": true
+    }
+  },
+  "HasTopDiffuse": true,
+  "HasTopNormals": false,
+  "HasTopSpecularMasks": false,
+  "HasTopEmissive": false,
+  "IsTranslucent": false,
+  "IsNull": false
+}

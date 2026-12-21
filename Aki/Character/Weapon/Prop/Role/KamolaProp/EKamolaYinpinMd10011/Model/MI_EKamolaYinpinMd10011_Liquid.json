@@ -1,0 +1,96 @@
+{
+  "BlendMode": 1,
+  "ShadingModel": 0,
+  "Textures": {
+    "BaseTex": {
+      "ObjectName": "Texture2D'T_EKamolaYinpinMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaYinpinMd10011/Model/T_EKamolaYinpinMd10011_D.1"
+    },
+    "PM_Diffuse": {
+      "ObjectName": "Texture2D'T_EKamolaYinpinMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaYinpinMd10011/Model/T_EKamolaYinpinMd10011_D.1"
+    },
+    "T_EKamolaYinpinMd10011_D": {
+      "ObjectName": "Texture2D'T_EKamolaYinpinMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaYinpinMd10011/Model/T_EKamolaYinpinMd10011_D.1"
+    },
+    "NoiseMask": {
+      "ObjectName": "Texture2D'T_PerlinNoiseBig'",
+      "ObjectPath": "Client/Content/Aki/Render/Common/T_PerlinNoiseBig.0"
+    },
+    "T_PerlinNoiseBig": {
+      "ObjectName": "Texture2D'T_PerlinNoiseBig'",
+      "ObjectPath": "Client/Content/Aki/Render/Common/T_PerlinNoiseBig.0"
+    },
+    "ReflectCubemap": {
+      "ObjectName": "TextureCube'T_LiNaXiTa_04_RCUBE'",
+      "ObjectPath": "Client/Content/Aki/Scene/ReflectionCubemaps/LiNaXiTa/T_LiNaXiTa_04_RCUBE.0"
+    },
+    "T_LiNaXiTa_04_RCUBE": {
+      "ObjectName": "TextureCube'T_LiNaXiTa_04_RCUBE'",
+      "ObjectPath": "Client/Content/Aki/Scene/ReflectionCubemaps/LiNaXiTa/T_LiNaXiTa_04_RCUBE.0"
+    },
+    "BubbleMask": {
+      "ObjectName": "Texture2D'T_BubbleMask'",
+      "ObjectPath": "Client/Content/Aki/Character/Textures/T_BubbleMask.0"
+    },
+    "T_BubbleMask": {
+      "ObjectName": "Texture2D'T_BubbleMask'",
+      "ObjectPath": "Client/Content/Aki/Character/Textures/T_BubbleMask.0"
+    }
+  },
+  "Colors": {
+    "WaterColor_High": {
+      "R": 0.244792,
+      "G": 0.007701,
+      "B": 0.0051,
+      "A": 1.0,
+      "Hex": "88150F"
+    },
+    "WPOGroup1": {
+      "R": -0.2,
+      "G": -0.55,
+      "B": 0.0,
+      "A": 0.0,
+      "Hex": "000000"
+    },
+    "WPOGroup2": {
+      "R": 0.333333,
+      "G": 0.0,
+      "B": 0.0,
+      "A": 0.0,
+      "Hex": "9C0000"
+    }
+  },
+  "Scalars": {
+    "Water_HighProcess": 0.6,
+    "WaterOpacity": 0.6,
+    "RefractionDepthBias": 0.0
+  },
+  "Switches": {},
+  "Properties": {
+    "BasePropertyOverrides": {
+      "bOverride_BlendMode": true,
+      "bOverride_TwoSided": true,
+      "TwoSided": true,
+      "bEnableSeparateTranslucency": true,
+      "bEnableAdaptiveTessellation": true,
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Unlit",
+      "OpacityMaskClipValue": 0.3333,
+      "RenderQueue": 300,
+      "bOverride_HasTranslucentPreDepth": true,
+      "bCastRayTracedShadows": true,
+      "bUsedWithSkeletalMesh": true,
+      "bSupportsUBInstancing": true,
+      "bUseFullPrecision": true,
+      "bUseFullPrecisionParams": true
+    }
+  },
+  "HasTopDiffuse": true,
+  "HasTopNormals": false,
+  "HasTopSpecularMasks": false,
+  "HasTopEmissive": false,
+  "IsTranslucent": false,
+  "IsNull": false
+}

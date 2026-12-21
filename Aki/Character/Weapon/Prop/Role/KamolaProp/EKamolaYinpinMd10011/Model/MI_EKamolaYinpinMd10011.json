@@ -1,0 +1,93 @@
+{
+  "BlendMode": 2,
+  "ShadingModel": 0,
+  "Textures": {
+    "MainTex": {
+      "ObjectName": "Texture2D'T_EKamolaYinpinMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaYinpinMd10011/Model/T_EKamolaYinpinMd10011_D.1"
+    },
+    "PM_Diffuse": {
+      "ObjectName": "Texture2D'T_EKamolaYinpinMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaYinpinMd10011/Model/T_EKamolaYinpinMd10011_D.1"
+    },
+    "T_EKamolaYinpinMd10011_D": {
+      "ObjectName": "Texture2D'T_EKamolaYinpinMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaYinpinMd10011/Model/T_EKamolaYinpinMd10011_D.1"
+    },
+    "PM_Normals": {
+      "ObjectName": "Texture2D'T_Cups_Cocktail_N'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Foods/Cups/Cups_Cocktail/Model/T_Cups_Cocktail_N.1"
+    },
+    "Normal_Roughness_Metallic": {
+      "ObjectName": "Texture2D'T_Cups_Cocktail_N'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Foods/Cups/Cups_Cocktail/Model/T_Cups_Cocktail_N.1"
+    },
+    "PBRCubeMap": {
+      "ObjectName": "TextureCube'T_Env_01_CUBE'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/CommonTexture/CharacterCubeMaps/T_Env_01_CUBE.0"
+    },
+    "T_Env_01_CUBE": {
+      "ObjectName": "TextureCube'T_Env_01_CUBE'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/CommonTexture/CharacterCubeMaps/T_Env_01_CUBE.0"
+    }
+  },
+  "Colors": {
+    "BaseColorTint": {
+      "R": 0.723498,
+      "G": 0.756234,
+      "B": 0.776042,
+      "A": 1.0,
+      "Hex": "DDE2E4"
+    },
+    "SubsurfaceColor": {
+      "R": 0.4,
+      "G": 0.4,
+      "B": 0.4,
+      "A": 0.0,
+      "Hex": "AAAAAA"
+    }
+  },
+  "Scalars": {
+    "OpacityIntensity": 0.7,
+    "TranslucentDitherVaule": 0.0,
+    "SolidShadowStrength": 0.0,
+    "NormalStrength": 1.0,
+    "MetalSpecularPower": 4.0,
+    "SpecularPower": 74.0,
+    "Roughness": 0.133333,
+    "Metalllic": 0.0,
+    "RefractionDepthBias": 0.0
+  },
+  "Switches": {
+    "UseDoubleSpecular": false,
+    "UsePBR": true,
+    "使用PBRMask": true,
+    "UseNormalMap": true,
+    "UseTranslucent": true
+  },
+  "Properties": {
+    "bHasStaticPermutationResource": true,
+    "BasePropertyOverrides": {
+      "bOverride_BlendMode": true,
+      "bOverride_TwoSided": true,
+      "TwoSided": true,
+      "bEnableAdaptiveTessellation": true,
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_ToonCommon",
+      "OpacityMaskClipValue": 0.3333,
+      "RenderQueue": 180,
+      "bOverride_HasTranslucentPreDepth": true,
+      "bHasTranslucentPreDepth": true,
+      "bCastRayTracedShadows": true,
+      "bIsOnlyForSkeletalMesh": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMorphTargets": true
+    }
+  },
+  "HasTopDiffuse": true,
+  "HasTopNormals": false,
+  "HasTopSpecularMasks": false,
+  "HasTopEmissive": false,
+  "IsTranslucent": true,
+  "IsNull": false
+}

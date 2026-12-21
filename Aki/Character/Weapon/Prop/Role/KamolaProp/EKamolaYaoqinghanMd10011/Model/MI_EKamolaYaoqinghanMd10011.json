@@ -1,0 +1,59 @@
+{
+  "BlendMode": 0,
+  "ShadingModel": 0,
+  "Textures": {
+    "MainTex": {
+      "ObjectName": "Texture2D'T_EKamolaYaoqinghanMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaYaoqinghanMd10011/Model/T_EKamolaYaoqinghanMd10011_D.1"
+    },
+    "PM_Diffuse": {
+      "ObjectName": "Texture2D'T_EKamolaYaoqinghanMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaYaoqinghanMd10011/Model/T_EKamolaYaoqinghanMd10011_D.1"
+    },
+    "T_EKamolaYaoqinghanMd10011_D": {
+      "ObjectName": "Texture2D'T_EKamolaYaoqinghanMd10011_D'",
+      "ObjectPath": "Client/Content/Aki/Character/Weapon/Prop/Role/KamolaProp/EKamolaYaoqinghanMd10011/Model/T_EKamolaYaoqinghanMd10011_D.1"
+    },
+    "PBRCubeMap": {
+      "ObjectName": "TextureCube'T_Env_01_CUBE'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/CommonTexture/CharacterCubeMaps/T_Env_01_CUBE.0"
+    },
+    "T_Env_01_CUBE": {
+      "ObjectName": "TextureCube'T_Env_01_CUBE'",
+      "ObjectPath": "Client/Content/Aki/Character/Role/CommonTexture/CharacterCubeMaps/T_Env_01_CUBE.0"
+    }
+  },
+  "Colors": {
+    "SubsurfaceColor": {
+      "R": 0.3,
+      "G": 0.3,
+      "B": 0.3,
+      "A": 0.0,
+      "Hex": "959595"
+    }
+  },
+  "Scalars": {
+    "SolidShadowStrength": 0.0,
+    "RefractionDepthBias": 0.0
+  },
+  "Switches": {},
+  "Properties": {
+    "BasePropertyOverrides": {
+      "bOverride_TwoSided": true,
+      "bEnableAdaptiveTessellation": true,
+      "ShadingModel": "MSM_ToonCommon",
+      "OpacityMaskClipValue": 0.3333,
+      "RenderQueue": 180,
+      "bCastRayTracedShadows": true,
+      "bIsOnlyForSkeletalMesh": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMorphTargets": true
+    }
+  },
+  "HasTopDiffuse": true,
+  "HasTopNormals": false,
+  "HasTopSpecularMasks": false,
+  "HasTopEmissive": false,
+  "IsTranslucent": false,
+  "IsNull": false
+}
